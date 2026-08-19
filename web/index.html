@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GODIMS - AI Support</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f4f6f8;
+      text-align: center;
+    }
+    h1 { color: #222; margin-bottom: 8px; }
+    p { color: #555; margin-top: 0; }
+    #talkBtn {
+      margin-top: 30px;
+      padding: 18px 40px;
+      font-size: 18px;
+      border: none;
+      border-radius: 50px;
+      background: #2d6cdf;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    #talkBtn:active { transform: scale(0.97); }
+    #status { margin-top: 20px; color: #333; font-size: 15px; }
+    #leaveBtn {
+      margin-top: 15px;
+      padding: 10px 24px;
+      border: none;
+      border-radius: 30px;
+      background: #d33;
+      color: white;
+      cursor: pointer;
+      display: none;
+    }
+    #micBtn {
+      margin-top: 10px;
+      padding: 10px 24px;
+      border: none;
+      border-radius: 30px;
+      background: #888;
+      color: white;
+      cursor: pointer;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>GODIMS Support</h1>
+  <p>বাটনে চাপ দিয়ে সরাসরি ভয়েসে কথা বলুন</p>
+
+  <button id="talkBtn">🎙️ Talk to Support</button>
+  <button id="micBtn">Mute / Unmute</button>
+  <button id="leaveBtn">Leave</button>
+
+  <div id="status"></div>
+  <div id="audioContainer"></div>
+
+  <script src="https://sdk.videosdk.live/js-sdk/0.3.6/videosdk.js"></script>
+  <script src="config.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
