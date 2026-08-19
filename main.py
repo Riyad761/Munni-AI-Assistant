@@ -358,8 +358,8 @@ if __name__ == "__main__":
             agent_id="GodimsSupportAgent",
             register=True,
             max_processes=10,
-            host="localhost",
-            port=8081,
+            host="0.0.0.0",
+            port=int(os.getenv("PORT", 8081)),  # Render Web Service নিজে থেকে PORT ভ্যারিয়েবল দেয়
         )
 
         job = WorkerJob(
